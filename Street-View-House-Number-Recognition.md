@@ -6,9 +6,9 @@
 其中，train.tar.gz 为训练数据集，test.tar.gz为测试数据集。注：extra.tar.gz是附加数据集，建议不使用。
 
 在 train.tar.gz 与 test.tar.gz 中，分别包含：<br>
-(1) 一些 .png 格式的图片，每张图片包含一个门牌号；<br>
-(2) 一个 digitStruct.mat 文件，包含每张图片所对应的门牌号，以及每个门牌号数字的位置信息；<br>
-(3) 一个 see_bboxes.m 文件，用于辅助 Matlab 环境下的处理，请忽略之。
+    (1) 一些 .png 格式的图片，每张图片包含一个门牌号；<br>
+    (2) 一个 digitStruct.mat 文件，包含每张图片所对应的门牌号，以及每个门牌号数字的位置信息；<br>
+    (3) 一个 see_bboxes.m 文件，用于辅助 Matlab 环境下的处理，请忽略之。
 
 # 任务要求
 1. 设计一个网络，用 train.tar.gz 中的数据进行训练，并用 test.tar.gz 中的数据进行测试；
